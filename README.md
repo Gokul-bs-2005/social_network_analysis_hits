@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HITS Algorithm – Authorities and Hubs
 
 A Social Network Analysis mini-project built with Python, NetworkX, Pandas,
@@ -83,3 +84,6 @@ The scores are relative to the network being analyzed.
 
 All members should understand the difference between hubs and authorities
 and be prepared to explain the sample network.
+=======
+# Social-Network-Analysis-HITS-
+>>>>>>> 9f8bf2f3c724310b0e4198d8d6b136f32a54a380
